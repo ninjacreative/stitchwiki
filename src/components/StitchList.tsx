@@ -16,7 +16,7 @@ function StitchList() {
   }, [])
 
   return (
-    <div>
+    <div className="stitch-grid">
       {stitches.map((stitch) => (
       <StitchCard 
         key={stitch.id}

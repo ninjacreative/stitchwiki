@@ -11,8 +11,10 @@
     color: $color-primary;
     margin-bottom: $spacing-sm;
   }
+}
 
-  p {
-    color: $color-text;
-  }
+.stitch-grid {
+  max-width: 800px;
+  margin: $spacing-lg auto;
+  padding: 0 $spacing-md;
 }

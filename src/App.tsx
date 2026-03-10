@@ -1,13 +1,13 @@
-import './App.scss'
-import StitchList from './components/StitchList'
-
+import { Routes, Route } from 'react-router-dom'
+import Home from './pages/Home'
+import Browse from './pages/Browse'
 
 function App() {
   return (
-    <div>
-      <h1>StitchWiki</h1>
-      <StitchList />
-    </div>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/browse" element={<Browse />} />
+    </Routes>
   )
 }
 
