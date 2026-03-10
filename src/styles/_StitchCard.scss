@@ -1,0 +1,18 @@
+@use 'variables' as *;
+
+.stitch-card {
+  border: 1px solid $color-border;
+  border-radius: $border-radius;
+  padding: $spacing-md;
+  margin-bottom: $spacing-sm;
+  background-color: white;
+
+  h2 {
+    color: $color-primary;
+    margin-bottom: $spacing-sm;
+  }
+
+  p {
+    color: $color-text;
+  }
+}
