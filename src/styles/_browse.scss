@@ -1,0 +1,15 @@
+@use 'variables' as *;
+
+.browse-page {
+  padding: $spacing-lg;
+
+  h1 {
+    margin-bottom: $spacing-lg;
+  }
+}
+
+.stitch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: $spacing-md;
+}

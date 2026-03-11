@@ -1,20 +1,25 @@
 @use 'variables' as *;
 
 .stitch-card {
-  border: 1px solid $color-border;
-  border-radius: $border-radius;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
   padding: $spacing-md;
-  margin-bottom: $spacing-sm;
-  background-color: white;
+  transition: box-shadow 0.2s ease;
 
-  h2 {
-    color: $color-primary;
-    margin-bottom: $spacing-sm;
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   }
-}
 
-.stitch-grid {
-  max-width: 800px;
-  margin: $spacing-lg auto;
-  padding: 0 $spacing-md;
+  &__name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 $spacing-sm;
+  }
+
+  &__meta {
+    font-size: 0.875rem;
+    color: #666;
+    margin: 0;
+  }
 }
