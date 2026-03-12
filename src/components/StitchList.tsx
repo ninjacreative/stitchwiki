@@ -5,7 +5,6 @@ import StitchCard from './StitchCard'
 function StitchList() {
   const [stitches, setStitches] = useState([])
 
-
   useEffect(() => {
     supabase
       .from('stitches')
@@ -20,6 +19,7 @@ function StitchList() {
       {stitches.map((stitch) => (
       <StitchCard 
         key={stitch.id}
+        id={stitch.id}
         name={stitch.name}
         craft={stitch.craft}
         difficulty={stitch.difficulty}

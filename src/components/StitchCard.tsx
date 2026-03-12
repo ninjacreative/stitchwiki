@@ -1,15 +1,18 @@
+import { Link } from 'react-router-dom'
+
 type StitchProps = {
+  id: string
   name: string
   craft: string
   difficulty: string
 }
 
-function StitchCard({ name, craft, difficulty }: StitchProps) {
+function StitchCard({ id, name, craft, difficulty }: StitchProps) {
   return (
-    <div className="stitch-card">
+    <Link to={`/stitch/${id}`} className="stitch-card">
       <h2 className="stitch-card__name">{name}</h2>
       <p className="stitch-card__meta">{craft} · {difficulty}</p>
-    </div>
+    </Link>
   )
 }
 
