@@ -14,12 +14,12 @@ function StitchDetail() {
   const [stitch, setStitch] = useState<Stitch | null>(null)
 
   useEffect(() => {
-    async function fetchStitch() {  
+    async function fetchStitch() {
       const { data, error } = await supabase
-      .from('stitches')
-      .select('*')
-      .eq('id', id)
-      .single()
+        .from('stitches')
+        .select('*')
+        .eq('id', id)
+        .single()
       if (error) {
         console.error(error)
       } else {
@@ -31,12 +31,15 @@ function StitchDetail() {
 
   if (!stitch) {
     return <p>Loading...</p>
-  } 
- 
+  }
+
   return (
-    <div>
-      <h3>{stitch.name}</h3>
-      <p>Stitch ID: {id}</p>
+    <div className='stitch-detail'>
+      <h3 className='stitch-detail__name'>{stitch.name}</h3>
+      <div className='stitch_detail__meta'>
+        <p>Craft: {stitch.craft} </p>
+        <p>Difficulty: {stitch.difficulty}</p>
+      </div>
     </div>
   )
 
